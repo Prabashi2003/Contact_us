@@ -1,0 +1,201 @@
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            height: auto !important;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.774);
+        }
+        .navigation {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            list-style-type: none;
+            align-items: center;
+            width: 100%;
+            height: auto;
+            margin-top:18px;
+            
+        }
+        
+
+        #headers {
+            width: 99%;
+            height: 70px;
+            display: flex;
+            position: fixed;
+            background-color: rgba(245, 245, 245, 0.756);
+            margin-top: 20px;
+            border-radius: 50px;
+          
+            font-family: 'Times New Roman', Times, serif;
+            box-shadow: 0px 1px 10px 0px rgb(70, 92, 119);
+            z-index: 1000;
+        }
+        #headers a {
+            text-decoration: none;
+            color: #030303e8;
+            padding: 15px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+          
+            transition-duration: 0.4s;
+        }
+        #headers a:hover {
+            background: linear-gradient(45deg, #9393a1, #92e4e2);
+            border-radius: 20px;
+            font-weight: bolder;
+            font-size: 17px;
+            transition-duration: 0.4s;
+        }
+        #headers a.active {
+            color: #642b47;
+            border-radius: 20px;
+            font-size: 17px;
+            font-weight: bold;
+        }
+        #headers a:hover:not(.active) {
+            color: #642b47;
+        }
+        
+        #logo2 {
+            width: 10%;
+            height: 75%;
+            right: 5%;
+            background: none;
+            margin-right: 15px;
+            margin-top: 10px;
+            border-style: none;
+            color: rgb(143, 108, 92);
+          
+            font-size: 18px;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        #logo2:hover {
+            font-size: 19px;
+            /* background-color: rgba(223, 66, 66, 0.6); */
+            cursor: pointer;
+            color: red;
+            transition-delay: 0.1S;
+            transform-style: preserve-3d;
+        }
+        
+
+
+footer{
+    width: 100%;
+    height: 500px;
+    background:#3a6569;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    border-top: solid 1px #919498;
+    box-shadow: 0 0 10px 0 #437e85;
+}
+
+.footer-main{
+    width: 90%;
+    height: 45vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: 10px;
+}
+
+.footer-top{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.footer-main ul li{
+    list-style: none;
+    margin: 10px 0;
+    text-align: left;
+    font-size: 0.9em;
+    color: #181717;
+    
+}
+
+.footer-main a{
+    
+    color: #212120;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.footer-main a:hover{
+    color: #ccc6a3;
+}
+
+.footer-main-p{
+    color: #ebe4cd;
+    font-size: 1.2rem;
+}
+
+.footer-item1{
+    flex-basis: 16%;
+}
+
+.footer-item2,.footer-item3{
+    flex-basis: 15%;
+}
+
+.footer-item4 ul li i{
+    color: #bbc2c9;
+    margin-right: 10px;
+}
+
+.footer-cent > div ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    font-size: 1.8rem;
+    transition: 0.7s;
+}
+
+.footer-cent > div ul:hover{
+    gap:80px;
+}
+
+.footer-icon{
+    cursor: pointer;
+    
+}
+
+
+.footer-bot{
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-bot-item{
+    margin-left: auto;
+}
+
+.footer-cent > div .hover-you:hover {
+    color: #ff0000;
+}
+.footer-cent > div .hover-wha:hover {
+    color: greenyellow;
+}
+.footer-cent > div .hover-face:hover {
+    color:blue;
+}
+.footer-cent > div .hover-inst:hover {
+    color: purple;
+}
+.footer-cent > div .hover-link:hover {
+    color:skyblue;
+}
+
+
